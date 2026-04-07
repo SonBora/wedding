@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>កញ្ចប់ 1400$ VIP - សុផលសំអាងការ</title>
+    <title>កញ្ចប់ 1400$ - សុផលសំអាងការ</title>
+
     <style>
         :root {
             --gold: #D4AF37;
@@ -11,43 +12,67 @@
             --white: #ffffff;
             --cream: #fdfaf5;
         }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            margin: 0; padding: 0;
+            margin: 0;
+            padding: 0;
             background-color: var(--cream);
             font-family: 'Khmer OS Battambang', sans-serif;
             color: #333;
         }
 
-        /* Header Section */
+        /* Header */
         .header {
             background: var(--maroon);
             color: rgb(229, 229, 0);
-            padding: 30px 15px;
+            padding: 25px 12px;
             text-align: center;
             border-bottom: 5px solid var(--gold);
         }
-        .header h1 { font-family: 'Khmer OS Muol Light', serif; font-size: 1.3rem; margin: 0; }
 
-        /* Package Details Box */
+        .header h1 {
+            font-family: 'Khmer OS Muol Light', serif;
+            font-size: 1.2rem;
+            margin: 0;
+        }
+
+        /* Details */
         .details-container {
-            width: 92%; margin: 20px auto;
+            width: 94%;
+            max-width: 600px;
+            margin: 15px auto;
             background: var(--white);
-            padding: 20px;
+            padding: 18px;
             border-radius: 15px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
             border-left: 5px solid var(--gold);
         }
-        .details-container h2 { 
-            color: var(--maroon); 
-            font-size: 1.4rem; 
+
+        .details-container h2 {
+            color: var(--maroon);
+            font-size: 1.3rem;
             margin-top: 0;
             border-bottom: 1px solid #eee;
-            padding-bottom: 10px;
+            padding-bottom: 8px;
         }
-        .item-list { list-style: none; padding: 0; line-height: 2.2; }
-        .item-list li::before { content: "💎 "; color: var(--gold); }
-        
-        .special-offer {
+
+        .item-list {
+            list-style: none;
+            padding: 0;
+            line-height: 2;
+        }
+
+        .item-list li::before {
+            content: "💎 ";
+            color: var(--gold);
+        }
+
+        /* Special Offer */
+        .promo-tag {
             background: #fff0f0;
             padding: 10px;
             border-radius: 8px;
@@ -58,45 +83,50 @@
             border: 1px dashed #d32f2f;
         }
 
-        /* Location Section */
+        /* Location */
         .location-box {
-            width: 92%; margin: 15px auto;
+            width: 94%;
+            max-width: 600px;
+            margin: 15px auto;
             background: #e9f5ff;
-            padding: 15px;
+            padding: 12px;
             border-radius: 10px;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             border: 1px solid #b3d7ff;
         }
 
-        /* --- UPDATED PORTRAIT GALLERY (Single Column) --- */
-        .gallery-title {
-            text-align: center; 
-            color: var(--maroon); 
-            margin: 35px 0 15px 0;
-            font-family: 'Khmer OS Muol Light';
-            font-size: 1.1rem;
+        .location-box a {
+            text-decoration: none;
+            color: #0066cc;
         }
 
+        /* Gallery Title */
+        .gallery-title {
+            text-align: center;
+            color: var(--maroon);
+            margin: 30px 0 10px 0;
+            font-family: 'Khmer OS Muol Light';
+            font-size: 1rem;
+        }
+
+        /* Portrait Gallery */
         .portrait-gallery {
             display: flex;
-            flex-direction: column; /* Stacks images vertically */
-            gap: 20px; /* Space between images */
-            padding: 0 15px 30px 15px;
-            width: 100%;
+            flex-direction: column;
+            gap: 18px;
+            padding: 0 12px 25px 12px;
         }
 
         .portrait-gallery img {
             width: 100%;
-            height: auto; /* Maintains portrait aspect ratio */
-            aspect-ratio: 3 / 4; /* Standard portrait crop */
+            aspect-ratio: 3 / 4;
             object-fit: cover;
             border-radius: 15px;
-            border: 2px solid var(--gold); /* Premium Gold border */
-            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
-            
-            /* The Transition Effect (Fade & Slide Up) */
+            border: 2px solid var(--gold);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+
             opacity: 0;
-            transform: translateY(30px);
+            transform: translateY(25px);
             animation: slideUpFade 0.7s ease-out forwards;
         }
 
@@ -107,16 +137,50 @@
             }
         }
 
+        /* Back Button */
         .back-btn {
-            display: block; width: 85%; margin: 10px auto 40px auto;
-            background: var(--maroon); color: white;
-            text-align: center; padding: 18px;
-            text-decoration: none; border-radius: 12px;
-            font-weight: bold; font-size: 1.1rem;
+            display: block;
+            width: 90%;
+            max-width: 500px;
+            margin: 10px auto 30px auto;
+            background: var(--maroon);
+            color: white;
+            text-align: center;
+            padding: 16px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 1rem;
             box-shadow: 0 4px 10px rgba(128,0,0,0.3);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #999;
+            font-size: 0.75rem;
+            background: #fff;
+            border-top: 1px solid #eee;
+        }
+
+        /* Small screens */
+        @media (max-width: 400px) {
+            .header h1 {
+                font-size: 1rem;
+            }
+
+            .details-container h2 {
+                font-size: 1.1rem;
+            }
+
+            .back-btn {
+                font-size: 0.95rem;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <div class="header">
@@ -124,49 +188,46 @@
     </div>
 
     <div class="details-container">
-        <h2>កញ្ចប់ 1400$ </h2>
+        <h2>កញ្ចប់ 1400$</h2>
+
         <ul class="item-list">
             <li>សំលៀកបំពាក់ថ្មី 12 ឈុត (អាចរើសបាន)</li>
-            <li>ចាក់ផ្ការវង់ក្នុងកម្មពិធី ឆាកថតរូបពេលទទួយលភ្ញៀវ</li>
+            <li>ចាក់ផ្ការវង់ក្នុងកម្មពិធី ឆាកថតរូបពេលទទួលភ្ញៀវ</li>
             <li>ខ្ទើយផាត់មុខ</li>
             <li>ឈុតផ្កាកុលាប១ឈុត (ផ្កាស្រស់)</li>
-             <li>កៅអីកាត់សក់</li>
+            <li>កៅអីកាត់សក់</li>
             <li>ព្រំអង្គុយឈុត និង ព្រំដើរ</li>
             <li>ជើងពានមាស 120</li>
             <li>ខ្នើយលោក</li>
             <li>ខ្នើយផ្ទឹមដងដៃ</li>
-            
         </ul>
-       </ul>
+
         <div class="promo-tag">
             🎁 Free ផាត់មុខជូនបងប្អូនអត់កំណត់
         </div>
-        </div>
     </div>
-<div class="location-box">
-    📍 <strong>ទីតាំង៖</strong> 
-    <a href="https://maps.app.goo.gl/mPP85XuQpvfmNjRj8" target="_blank">
-        ភូមិដំណាក់ក្រសាំង ឃុំប្រភ្នំ ស្រុកអង្គរជ័យ ខេត្តកំពត (នៅខាងជើងផ្សារក្តួច 500m)
-    </a>
-</div>
+
+    <div class="location-box">
+        📍 <strong>ទីតាំង៖</strong>
+        <a href="https://maps.app.goo.gl/mPP85XuQpvfmNjRj8" target="_blank">
+            ភូមិដំណាក់ក្រសាំង ឃុំប្រភ្នំ ស្រុកអង្គរជ័យ ខេត្តកំពត (នៅខាងជើងផ្សារក្តួច 500m)
+        </a>
+    </div>
 
     <h3 class="gallery-title">រូបភាពគំរូសម្លៀកបំពាក់</h3>
 
-    
-    <div class="gallery">
+    <div class="portrait-gallery">
         <img src="sophalimg1.jpg" style="animation-delay: 0.1s;">
         <img src="img3.jpg" style="animation-delay: 0.2s;">
         <img src="img4.jpg" style="animation-delay: 0.3s;">
         <img src="img5.jpg" style="animation-delay: 0.4s;">
         <img src="img7.jpg" style="animation-delay: 0.5s;">
         <img src="img8.jpg" style="animation-delay: 0.6s;">
-        </div>
-
+    </div>
 
     <a href="index.html" class="back-btn">ត្រឡប់ទៅទំព័រដើម</a>
 
-    <footer style="text-align:center; padding: 20px; color: #999; font-size: 0.8rem; background: #fff;
-     border-top: 1px solid #eee;">
+    <footer>
         សុផលសំអាងការ - ខេត្តកំពត
     </footer>
 
